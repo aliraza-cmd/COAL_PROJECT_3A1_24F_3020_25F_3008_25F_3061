@@ -15,25 +15,6 @@
 
 ---
 
-## 📁 Repository Structure
-
-```
-├── build.bat                  # One-click build and launch script for DOSBox
-├── run.bat                    # Quick launcher for MARIO.COM
-├── MARIO.COM                  # Generated 16-bit executable binary
-├── README.md                  # Project overview, team allocation, and build guide
-├── docs/
-│   └── ALI_VIVA_AND_CONCEPT_GUIDE.md  # Detailed concepts, memory architecture & viva prep
-└── src/
-    ├── mario.asm              # Master program entry point (ORG 100h) & state controller
-    ├── const.inc              # Global EQU constants (dimensions, colors, tile IDs)
-    ├── data.inc               # Global memory variables & segment pointers
-    ├── video.asm              # Mode 13h, primitives & double buffering (Ali)
-    ├── map.asm                # Tile map data, GetTile & ResetMap (Ali)
-    └── sprites.asm            # Original 16x16 / 16x32 bitmaps & DrawSprite (Ali)
-```
-
----
 
 ## ⚙️ How to Build and Run
 
